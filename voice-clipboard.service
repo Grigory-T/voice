@@ -1,0 +1,14 @@
+[Unit]
+Description=Voice Clipboard
+After=graphical-session.target
+Wants=graphical-session.target
+
+[Service]
+Type=simple
+WorkingDirectory=__WORKDIR__
+ExecStart=__EXECSTART__
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target
